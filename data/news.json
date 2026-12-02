@@ -3,15 +3,50 @@
   "t": "Guidance: Register of licensed sponsors: students",
   "u": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
   "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-11-30",
+  "d": "2026-12-02",
   "x": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes."
  },
  {
   "t": "Guidance: Register of licensed sponsors: workers",
   "u": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
   "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-11-30",
+  "d": "2026-12-02",
   "x": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes."
+ },
+ {
+  "t": "Prove your English language abilities with a secure English language test (SELT)",
+  "u": "https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-02",
+  "x": "For visa or citizenship applications, you may need to prove your knowledge of English by passing a secure English language test (SELT)."
+ },
+ {
+  "t": "Guidance: Immigration Rules archive: 29 October 2026 to 29 November 2026",
+  "u": "https://www.gov.uk/government/publications/immigration-rules-archive-29-october-2026-to-29-november-2026",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-02",
+  "x": "Immigration Rules archive for 29 October 2026 to 29 November 2026."
+ },
+ {
+  "t": "Guidance: UK tuberculosis technical instructions",
+  "u": "https://www.gov.uk/government/publications/uk-tuberculosis-technical-instructions",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-01",
+  "x": "Explains the pre-departure screening programme for applicants to the UK and provides guidance for those who conduct tuberculosis (TB) scr..."
+ },
+ {
+  "t": "Guidance: UKRI endorsement: employing or hosting institutions (Global Talent visa)",
+  "u": "https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-01",
+  "x": "A list of employing or hosting institutions approved by UK Research and Innovation (UKRI) for Global Talent."
+ },
+ {
+  "t": "Guidance: UKRI endorsement: endorsed funders (Global Talent visa)",
+  "u": "https://www.gov.uk/government/publications/ukri-endorsement-endorsed-funders-global-talent-visa",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-01",
+  "x": "A list of endorsed funders approved by UK Research and Innovation (UKRI) for Global Talent."
  },
  {
   "t": "Guidance: Illegal working civil penalties for UK employers",
@@ -96,13 +131,6 @@
   "s": "UK Visas and Immigration (GOV.UK)",
   "d": "2026-11-24",
   "x": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications."
- },
- {
-  "t": "Prove your English language abilities with a secure English language test (SELT)",
-  "u": "https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-11-23",
-  "x": "For visa or citizenship applications, you may need to prove your knowledge of English by passing a secure English language test (SELT)."
  },
  {
   "t": "Guidance: Returns preparation: caseworker guidance",
@@ -530,33 +558,5 @@
   "s": "UK Visas and Immigration (GOV.UK)",
   "d": "2026-10-12",
   "x": "Immigration Rules archive for 3 August 2026 to 7 October 2026."
- },
- {
-  "t": "Guidance: Offender management: caseworker guidance",
-  "u": "https://www.gov.uk/government/publications/offender-management-caseworker-guidance",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-10-09",
-  "x": "Immigration staff guidance on dealing with immigration enforcement matters within the UK."
- },
- {
-  "t": "Guidance: Continuous residence: caseworker guidance",
-  "u": "https://www.gov.uk/government/publications/continuous-residence-caseworker-guidance",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-10-08",
-  "x": "Immigration staff guidance on assessing and calculating the requirements under Appendix Continuous Residence."
- },
- {
-  "t": "Guidance: Sponsor a worker: sponsor guidance part 2",
-  "u": "https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-2-sponsor-a-worker",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-10-08",
-  "x": "Guidance for sponsors on sponsoring a worker."
- },
- {
-  "t": "Guidance: Sponsor guidance appendix D: keeping records for sponsorship",
-  "u": "https://www.gov.uk/government/publications/keep-records-for-sponsorship-appendix-d",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-10-08",
-  "x": "Guide to the sponsorship documents that Worker and Temporary Worker sponsors must keep."
  }
 ]
