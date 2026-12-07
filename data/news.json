@@ -3,22 +3,50 @@
   "t": "Guidance: Register of licensed sponsors: students",
   "u": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
   "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-12-04",
+  "d": "2026-12-07",
   "x": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes."
  },
  {
   "t": "Guidance: Register of licensed sponsors: workers",
   "u": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
   "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-12-04",
+  "d": "2026-12-07",
   "x": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes."
  },
  {
   "t": "Prove your English language abilities with a secure English language test (SELT)",
   "u": "https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt",
   "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-12-02",
+  "d": "2026-12-07",
   "x": "For visa or citizenship applications, you may need to prove your knowledge of English by passing a secure English language test (SELT)."
+ },
+ {
+  "t": "Guidance: Brazil: tuberculosis test clinics for a UK visa",
+  "u": "https://www.gov.uk/government/publications/brazil-tuberculosis-test-clinics-for-a-uk-visa",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-07",
+  "x": "Where to get tested for tuberculosis (TB) in Brazil for your UK visa application."
+ },
+ {
+  "t": "Guidance: Bangladesh: country policy and information notes",
+  "u": "https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-07",
+  "x": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications."
+ },
+ {
+  "t": "Guidance: Workers and Temporary Workers: guidance for sponsors part 3: sponsor duties and compliance",
+  "u": "https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-3-sponsor-duties-and-compliance",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-07",
+  "x": "Guidance for sponsors on sponsor duties and compliance."
+ },
+ {
+  "t": "Guidance: Workers and Temporary Workers - guidance for sponsors part 1: apply for a licence",
+  "u": "https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-1-apply-for-a-licence",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-07",
+  "x": "Guidance for sponsors on applying for a licence."
  },
  {
   "t": "Guidance: Immigration Rules archive: 29 October 2026 to 29 November 2026",
@@ -201,13 +229,6 @@
   "s": "UK Visas and Immigration (GOV.UK)",
   "d": "2026-11-13",
   "x": "What to do if you get an email, telephone call or letter from someone pretending to be the Home Office."
- },
- {
-  "t": "Guidance: Brazil: tuberculosis test clinics for a UK visa",
-  "u": "https://www.gov.uk/government/publications/brazil-tuberculosis-test-clinics-for-a-uk-visa",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-11-12",
-  "x": "Where to get tested for tuberculosis (TB) in Brazil for your UK visa application."
  },
  {
   "t": "Guidance: Nepal: tuberculosis test clinics for a UK visa",
@@ -427,13 +448,6 @@
   "x": "Immigration staff guidance on identity requirements which must be met by a person during their immigration and citizenship journey."
  },
  {
-  "t": "Guidance: Bangladesh: country policy and information notes",
-  "u": "https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-10-22",
-  "x": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications."
- },
- {
   "t": "Guidance: Examining identity documents",
   "u": "https://www.gov.uk/government/publications/recognising-fraudulent-identity-documents",
   "s": "UK Visas and Immigration (GOV.UK)",
@@ -544,19 +558,5 @@
   "s": "UK Visas and Immigration (GOV.UK)",
   "d": "2026-10-12",
   "x": "Operational statistics on how many people have created an account to access an eVisa."
- },
- {
-  "t": "Guidance: Exclusion from the UK – decisions and orders: caseworker guidance",
-  "u": "https://www.gov.uk/government/publications/exclusion-decisions-and-exclusion-orders",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-10-12",
-  "x": "Immigration staff guidance on decisions and orders on the exclusion of foreign nationals from the UK."
- },
- {
-  "t": "Guidance: Immigration Rules archive: 3 August 2026 to 7 October 2026",
-  "u": "https://www.gov.uk/government/publications/immigration-rules-archive-3-august-2026-to-7-october-2026",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-10-12",
-  "x": "Immigration Rules archive for 3 August 2026 to 7 October 2026."
  }
 ]
