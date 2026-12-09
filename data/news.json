@@ -1,16 +1,30 @@
 [
  {
+  "t": "Form: Become a British citizen by naturalisation (form AN)",
+  "u": "https://www.gov.uk/government/publications/become-a-british-citizen-by-naturalisation-form-an",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-09",
+  "x": "Apply for citizenship by naturalisation if you live in the Channel Islands, Isle of Man, a British Overseas Territory or if you live else..."
+ },
+ {
+  "t": "Form: Apply by post for British citizenship as a person of Chagossian descent (form BIOT)",
+  "u": "https://www.gov.uk/government/publications/apply-by-post-for-british-citizenship-as-a-person-of-chagossian-descent-form-biot",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-09",
+  "x": "Apply for citizenship as a direct descendant of a citizen of the UK and Colonies who was born in the British Indian Ocean Territory."
+ },
+ {
   "t": "Guidance: Register of licensed sponsors: students",
   "u": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
   "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-12-07",
+  "d": "2026-12-08",
   "x": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes."
  },
  {
   "t": "Guidance: Register of licensed sponsors: workers",
   "u": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
   "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-12-07",
+  "d": "2026-12-08",
   "x": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes."
  },
  {
@@ -544,19 +558,5 @@
   "s": "UK Visas and Immigration (GOV.UK)",
   "d": "2026-10-15",
   "x": "Immigration staff guidance on applications under the EU Settlement Scheme."
- },
- {
-  "t": "Guidance: EU Settlement Scheme: looked-after children and care leavers guidance",
-  "u": "https://www.gov.uk/government/publications/eu-settlement-scheme-looked-after-children-and-care-leavers-guidance",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-10-12",
-  "x": "Guidance for local authorities and health and social care trusts to make sure looked-after children and care leavers apply to the EU Sett..."
- },
- {
-  "t": "Transparency data: Online immigration status (eVisa): UKVI account creation data",
-  "u": "https://www.gov.uk/government/publications/online-immigration-status-evisa-ukvi-account-creation-data",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-10-12",
-  "x": "Operational statistics on how many people have created an account to access an eVisa."
  }
 ]
