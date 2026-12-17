@@ -63,6 +63,34 @@
   "x": "How to apply to become a British citizen again after giving up (renouncing) citizenship."
  },
  {
+  "t": "Guidance: Syria: country policy and information notes",
+  "u": "https://www.gov.uk/government/publications/syria-country-policy-and-information-notes",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-17",
+  "x": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications."
+ },
+ {
+  "t": "Guidance: Registration as a British Overseas Territories citizen (BOTC(F))",
+  "u": "https://www.gov.uk/government/publications/registration-as-a-british-overseas-territories-citizen-botcf",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-17",
+  "x": "Guidance for people born before July 2006 to unmarried fathers connected to a British overseas territory."
+ },
+ {
+  "t": "Guidance: Form UKF: guidance",
+  "u": "https://www.gov.uk/government/publications/form-ukf-guidance",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-17",
+  "x": "Guidance to register as a British citizen if you were born to a British father and your parents were not married."
+ },
+ {
+  "t": "Guidance: Immigration status and enforcement action: caseworker guidance",
+  "u": "https://www.gov.uk/government/publications/immigration-status-and-enforcement-action-caseworker-guidance",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-17",
+  "x": "Immigration staff guidance on considering immigration status and deciding enforcement action."
+ },
+ {
   "t": "Guidance: Family life and exceptional circumstances: caseworker guidance",
   "u": "https://www.gov.uk/government/publications/family-life-as-a-partner-or-parent-private-life-and-exceptional-circumstance",
   "s": "UK Visas and Immigration (GOV.UK)",
@@ -392,13 +420,6 @@
   "x": "Immigration staff guidance on processing applications for a fee waiver."
  },
  {
-  "t": "Guidance: Syria: country policy and information notes",
-  "u": "https://www.gov.uk/government/publications/syria-country-policy-and-information-notes",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-11-24",
-  "x": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications."
- },
- {
   "t": "Guidance: China: country policy and information notes",
   "u": "https://www.gov.uk/government/publications/china-country-policy-and-information-notes",
   "s": "UK Visas and Immigration (GOV.UK)",
@@ -537,26 +558,5 @@
   "s": "UK Visas and Immigration (GOV.UK)",
   "d": "2026-11-02",
   "x": "Where to get tested for tuberculosis (TB) in Morocco for your UK visa application."
- },
- {
-  "t": "Guidance: Vietnam: tuberculosis test clinics for a UK visa",
-  "u": "https://www.gov.uk/government/publications/vietnam-tuberculosis-test-clinics-for-a-uk-visa",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-10-29",
-  "x": "Where to get tested for tuberculosis (TB) in Vietnam for your UK visa application."
- },
- {
-  "t": "Guidance: Russia: tuberculosis test clinics for a UK visa",
-  "u": "https://www.gov.uk/government/publications/tuberculosis-test-for-a-uk-visa-clinics-in-the-russian-federation",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-10-29",
-  "x": "Where to get tested for tuberculosis (TB) in Russia for your UK visa application."
- },
- {
-  "t": "Guidance: UK visas on a Temporary Work route: caseworker guidance",
-  "u": "https://www.gov.uk/government/publications/guidance-on-application-for-uk-visa-under-tier-5-temporary-worker",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-10-29",
-  "x": "Immigration staff guidance on the policy on applications for a visa or visa extension under a Temporary Work route."
  }
 ]
