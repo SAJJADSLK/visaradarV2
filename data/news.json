@@ -3,15 +3,29 @@
   "t": "Guidance: Register of licensed sponsors: students",
   "u": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
   "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-12-17",
+  "d": "2026-12-18",
   "x": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes."
  },
  {
   "t": "Guidance: Register of licensed sponsors: workers",
   "u": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
   "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-12-17",
+  "d": "2026-12-18",
   "x": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes."
+ },
+ {
+  "t": "Guidance: EU Settlement Scheme: caseworker guidance",
+  "u": "https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-18",
+  "x": "Immigration staff guidance on applications under the EU Settlement Scheme."
+ },
+ {
+  "t": "Guidance: Exemptions for visa applications: caseworker guidance",
+  "u": "https://www.gov.uk/government/publications/exempt-exm",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-18",
+  "x": "Immigration staff guidance on how to handle exemptions for visa applications made outside the UK."
  },
  {
   "t": "Guidance: Form B(OTA): guidance",
@@ -145,13 +159,6 @@
   "s": "UK Visas and Immigration (GOV.UK)",
   "d": "2026-12-14",
   "x": "Guidance to register a child under 18 as a British citizen."
- },
- {
-  "t": "Guidance: EU Settlement Scheme: caseworker guidance",
-  "u": "https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-12-14",
-  "x": "Immigration staff guidance on applications under the EU Settlement Scheme."
  },
  {
   "t": "Guidance: Returns preparation: caseworker guidance",
@@ -551,12 +558,5 @@
   "s": "UK Visas and Immigration (GOV.UK)",
   "d": "2026-11-03",
   "x": "Information for government representatives and members of official government staff attending a qualifying international conference in th..."
- },
- {
-  "t": "Guidance: Morocco: tuberculosis test clinics for a UK visa",
-  "u": "https://www.gov.uk/government/publications/tuberculosis-test-for-a-uk-visa-clinics-in-morocco",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-11-02",
-  "x": "Where to get tested for tuberculosis (TB) in Morocco for your UK visa application."
  }
 ]
