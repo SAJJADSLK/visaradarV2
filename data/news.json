@@ -3,15 +3,50 @@
   "t": "Guidance: Register of licensed sponsors: students",
   "u": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
   "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-12-18",
+  "d": "2026-12-21",
   "x": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes."
  },
  {
   "t": "Guidance: Register of licensed sponsors: workers",
   "u": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
   "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-12-18",
+  "d": "2026-12-21",
   "x": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes."
+ },
+ {
+  "t": "Form: Register child under 18 as British citizen (form MN1)",
+  "u": "https://www.gov.uk/government/publications/register-child-under-18-as-british-citizen-form-mn1",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-21",
+  "x": "Register a child under 18 as a British citizen if you live in the Channel Islands, Isle of Man, a British Overseas Territory or if you li..."
+ },
+ {
+  "t": "Form: Register as a British citizen (form B(OTA))",
+  "u": "https://www.gov.uk/government/publications/register-as-a-british-citizen-form-bota",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-21",
+  "x": "Register as a British Citizen if you're a British overseas territories citizen, British Overseas citizen, British protected person, Briti..."
+ },
+ {
+  "t": "Form: Application to register as British overseas territories citizen",
+  "u": "https://www.gov.uk/government/publications/application-to-register-as-british-overseas-territories-citizen",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-21",
+  "x": "Form to register as a British overseas territories citizen after giving up (renouncing) citizenship: form RS2."
+ },
+ {
+  "t": "Form: Register as a British citizen (form RS1)",
+  "u": "https://www.gov.uk/government/publications/register-as-a-british-citizen-form-rs1",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-21",
+  "x": "Apply to become a British citizen again after giving up (renouncing) citizenship."
+ },
+ {
+  "t": "Form: Register as a British citizen (form T)",
+  "u": "https://www.gov.uk/government/publications/register-as-a-british-citizen-form-t",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-21",
+  "x": "Register as a British citizen if you were born on or after 1 January 1983 and lived in the UK until the age of 10."
  },
  {
   "t": "Guidance: EU Settlement Scheme: caseworker guidance",
@@ -523,40 +558,5 @@
   "s": "UK Visas and Immigration (GOV.UK)",
   "d": "2026-11-05",
   "x": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications."
- },
- {
-  "t": "Guidance: Private life: caseworker guidance",
-  "u": "https://www.gov.uk/government/publications/private-life-caseworker-guidance",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-11-05",
-  "x": "Immigration staff guidance on how to consider applications for permission to stay in the UK on the basis of private life."
- },
- {
-  "t": "Guidance: High Potential Individual visa: global universities list",
-  "u": "https://www.gov.uk/government/publications/high-potential-individual-visa-global-universities-list",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-11-04",
-  "x": "Find out if your university qualification means you're eligible for a High Potential Individual visa."
- },
- {
-  "t": "Guidance: Powers and operational procedure: caseworker guidance",
-  "u": "https://www.gov.uk/government/publications/powers-and-operational-procedure-caseworker-guidance",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-11-03",
-  "x": "Immigration staff guidance on administrative and criminal powers for officers dealing with immigration enforcement matters within the UK."
- },
- {
-  "t": "Government travel",
-  "u": "https://www.gov.uk/guidance/government-travel",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-11-03",
-  "x": "If you are travelling to the UK for government purposes, your travel requirements depend on your nationality."
- },
- {
-  "t": "Consular officer or employee based in the UK",
-  "u": "https://www.gov.uk/guidance/consular-officer-or-employee-based-in-the-uk",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-11-03",
-  "x": "Information on what to do if you are a consular officer or a consular employee based in the UK."
  }
 ]
