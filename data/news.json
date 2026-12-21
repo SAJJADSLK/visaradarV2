@@ -49,6 +49,13 @@
   "x": "Register as a British citizen if you were born on or after 1 January 1983 and lived in the UK until the age of 10."
  },
  {
+  "t": "Prove your English language abilities with a secure English language test (SELT)",
+  "u": "https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-21",
+  "x": "For visa or citizenship applications, you may need to prove your knowledge of English by passing a secure English language test (SELT)."
+ },
+ {
   "t": "Guidance: EU Settlement Scheme: caseworker guidance",
   "u": "https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance",
   "s": "UK Visas and Immigration (GOV.UK)",
@@ -166,13 +173,6 @@
   "s": "UK Visas and Immigration (GOV.UK)",
   "d": "2026-12-15",
   "x": "Immigration staff guidance on the common travel area (CTA)."
- },
- {
-  "t": "Prove your English language abilities with a secure English language test (SELT)",
-  "u": "https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-12-14",
-  "x": "For visa or citizenship applications, you may need to prove your knowledge of English by passing a secure English language test (SELT)."
  },
  {
   "t": "Guidance: Bangladesh: country policy and information notes",
