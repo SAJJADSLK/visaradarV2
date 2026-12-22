@@ -14,6 +14,13 @@
   "x": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes."
  },
  {
+  "t": "Guidance: Biometric information: caseworker guidance",
+  "u": "https://www.gov.uk/government/publications/biometric-information",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-22",
+  "x": "Immigration staff guidance on managing an applicant's biometric information."
+ },
+ {
   "t": "Form: Register child under 18 as British citizen (form MN1)",
   "u": "https://www.gov.uk/government/publications/register-child-under-18-as-british-citizen-form-mn1",
   "s": "UK Visas and Immigration (GOV.UK)",
@@ -551,12 +558,5 @@
   "s": "UK Visas and Immigration (GOV.UK)",
   "d": "2026-11-06",
   "x": "How to apply for a Student sponsor licence and how to sponsor a student."
- },
- {
-  "t": "Guidance: Georgia: country policy and information notes",
-  "u": "https://www.gov.uk/government/publications/georgia-country-policy-and-information-notes",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-11-05",
-  "x": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications."
  }
 ]
