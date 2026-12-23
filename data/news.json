@@ -14,6 +14,20 @@
   "x": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes."
  },
  {
+  "t": "Guidance: Syria: country policy and information notes",
+  "u": "https://www.gov.uk/government/publications/syria-country-policy-and-information-notes",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-23",
+  "x": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications."
+ },
+ {
+  "t": "Guidance: Illegal working civil penalties for UK employers",
+  "u": "https://www.gov.uk/government/publications/illegal-working-penalties-uk-report",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-23",
+  "x": "A quarterly report listing the fines (civil penalties) for illegal working given to employers in the UK."
+ },
+ {
   "t": "Guidance: Biometric information: caseworker guidance",
   "u": "https://www.gov.uk/government/publications/biometric-information",
   "s": "UK Visas and Immigration (GOV.UK)",
@@ -131,13 +145,6 @@
   "s": "UK Visas and Immigration (GOV.UK)",
   "d": "2026-12-17",
   "x": "How to apply to become a British citizen again after giving up (renouncing) citizenship."
- },
- {
-  "t": "Guidance: Syria: country policy and information notes",
-  "u": "https://www.gov.uk/government/publications/syria-country-policy-and-information-notes",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-12-17",
-  "x": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications."
  },
  {
   "t": "Guidance: Registration as a British Overseas Territories citizen (BOTC(F))",
@@ -397,13 +404,6 @@
   "s": "UK Visas and Immigration (GOV.UK)",
   "d": "2026-12-01",
   "x": "A list of endorsed funders approved by UK Research and Innovation (UKRI) for Global Talent."
- },
- {
-  "t": "Guidance: Illegal working civil penalties for UK employers",
-  "u": "https://www.gov.uk/government/publications/illegal-working-penalties-uk-report",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-11-30",
-  "x": "A quarterly report listing the fines (civil penalties) for illegal working given to employers in the UK."
  },
  {
   "t": "Guidance: Illegal working civil penalties national report",
