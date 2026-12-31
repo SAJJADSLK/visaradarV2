@@ -3,15 +3,29 @@
   "t": "Guidance: Register of licensed sponsors: students",
   "u": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
   "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-12-30",
+  "d": "2026-12-31",
   "x": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes."
  },
  {
   "t": "Guidance: Register of licensed sponsors: workers",
   "u": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
   "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-12-30",
+  "d": "2026-12-31",
   "x": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes."
+ },
+ {
+  "t": "Guidance: Student sponsor guidance",
+  "u": "https://www.gov.uk/government/publications/student-sponsor-guidance",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-31",
+  "x": "How to apply for a Student sponsor licence and how to sponsor a student."
+ },
+ {
+  "t": "Guidance: Student route: caseworker guidance",
+  "u": "https://www.gov.uk/government/publications/student-route-caseworker-guidance",
+  "s": "UK Visas and Immigration (GOV.UK)",
+  "d": "2026-12-31",
+  "x": "Immigration staff guidance on how to consider applications from people to enter or remain in the UK as students."
  },
  {
   "t": "Financial evidence for Student and Child Student visa applicants",
@@ -544,19 +558,5 @@
   "s": "UK Visas and Immigration (GOV.UK)",
   "d": "2026-11-18",
   "x": "Immigration staff guidance on how to apply the policy on illegal working as a breach of asylum support conditions."
- },
- {
-  "t": "Guidance: Ethiopia: country policy and information notes",
-  "u": "https://www.gov.uk/government/publications/ethiopia-country-policy-and-information-notes",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-11-17",
-  "x": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications."
- },
- {
-  "t": "Guidance: Fraud, tricks and scams",
-  "u": "https://www.gov.uk/government/publications/frauds-tricks-and-scams",
-  "s": "UK Visas and Immigration (GOV.UK)",
-  "d": "2026-11-13",
-  "x": "What to do if you get an email, telephone call or letter from someone pretending to be the Home Office."
  }
 ]
